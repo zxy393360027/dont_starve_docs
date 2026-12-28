@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>剑与青铜 · 饥荒联机版大型 Mod 概念宣传页</title>
-<meta name="description" content="饥荒联机版大型 Mod 概念宣传：西幻剑与魔法职业 × 东方上古青铜神话 Boss × 中华烟火料理。">
+<title>荒原百味录 · 饥荒联机版大型 Mod 概念宣传页</title>
+<meta name="description" content="饥荒联机版大型 Mod 概念宣传：西幻剑与魔法职业 × 东方上古凶兽与荒冢尸潮 Boss × 中华烟火料理。">
 <style>
 :root{
   --ink:#0b0d0b; --ink-2:#121512; --ink-3:#1a1e19;
@@ -66,9 +66,10 @@ a{color:inherit}
   background:radial-gradient(circle,rgba(224,84,44,.28) 0%,rgba(201,164,92,.10) 40%,transparent 68%)}
 .trio::after{content:"";position:absolute;left:8%;right:8%;bottom:4%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 .trio img{position:relative;min-width:0;height:88%;width:auto;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7));animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}
-.trio img:nth-child(1){height:80%;margin-right:-6%;animation-delay:.25s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.88)}
-.trio img:nth-child(2){z-index:2;animation-delay:.05s}
-.trio img:nth-child(3){height:78%;margin-left:-6%;animation-delay:.45s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.88)}
+.trio img:nth-child(1){height:78%;margin-right:-5%;animation-delay:.25s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.88)}
+.trio img:nth-child(2){height:86%;z-index:2;margin-right:-4%;animation-delay:.05s}
+.trio img:nth-child(3){height:86%;z-index:2;margin-left:-4%;animation-delay:.2s}
+.trio img:nth-child(4){height:78%;margin-left:-4%;animation-delay:.45s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.88)}
 @keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 .scroll-hint{position:relative;z-index:1;justify-self:center;font-family:var(--latin);letter-spacing:.5em;font-size:11px;color:var(--mute);text-align:center}
 .scroll-hint::after{content:"";display:block;width:1px;height:42px;margin:10px auto 0;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite}
@@ -93,6 +94,9 @@ section.block{padding:clamp(80px,11vw,150px) clamp(16px,5vw,64px);position:relat
 .hero-card.flip .pic{order:2}
 .hero-card[data-c=crimson]{--acc:#d24a3a}
 .hero-card[data-c=ranger]{--acc:#7fae7a}
+.hero-card[data-c=krina]{--acc:#c084fc}
+.hero-card[data-c=krina] .skill{background:radial-gradient(circle at 50% 38%,#2b2352 0%,#15121f 62%,#090b10 100%)}
+.hero-card[data-c=krina] .skill img{object-fit:contain;padding:14px 16px 30px;opacity:.95;filter:drop-shadow(0 0 16px rgba(192,132,252,.35))}
 .pic{position:relative;display:flex;align-items:flex-end;justify-content:center;min-height:420px;
   background:radial-gradient(ellipse at 50% 85%,color-mix(in srgb,var(--acc) 35%,transparent),transparent 65%)}
 .pic img{max-height:460px;width:auto;filter:drop-shadow(0 16px 24px rgba(0,0,0,.65))}
@@ -119,10 +123,6 @@ section.block{padding:clamp(80px,11vw,150px) clamp(16px,5vw,64px);position:relat
 .skill kbd{font-family:var(--mono);font-size:11px;color:var(--acc);display:block}
 .more{display:inline-block;margin-top:22px;color:var(--acc);text-decoration:none;letter-spacing:.14em;font-size:14px;border-bottom:1px solid transparent}
 .more:hover{border-color:var(--acc)}
-.gif-strip{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:12px;border:1px dashed rgba(210,74,58,.4)}
-.gif-strip img{width:240px;aspect-ratio:540/304;object-fit:cover}
-.gif-strip p{font-size:14px;color:var(--mute)}
-.gif-strip p b{color:#e8786b;display:block;font-size:16px}
 .roster-next{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .roster-next div{border:1px dashed var(--line);padding:22px 14px;text-align:center;color:var(--mute);font-size:15px;letter-spacing:.1em;background:repeating-linear-gradient(-45deg,transparent 0 8px,rgba(201,164,92,.03) 8px 9px)}
 .roster-next div::before{content:"?";display:block;font-family:var(--latin);font-size:38px;color:var(--gold-lo);line-height:1.2}
@@ -168,8 +168,24 @@ section.block{padding:clamp(80px,11vw,150px) clamp(16px,5vw,64px);position:relat
 .tier{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;width:100%}
 .tier .t{flex:0 1 210px;padding:12px 10px;text-align:center;font-size:14px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--mute);line-height:1.4}
 .tier .t.got{border-color:var(--ember);color:#f4c9a4;background:rgba(224,84,44,.14)}
-.tier .t.got::after{content:"已实装原型";display:block;font-size:11px;color:var(--ember);letter-spacing:.12em}
+.tier .t.got::after{content:"已实装";display:block;font-size:11px;color:var(--ember);letter-spacing:.12em}
 .tier-label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--gold);margin-top:8px}
+.boss-main.flip .boss-art{order:2}
+.boss-main.boss-undead{margin-top:100px}
+.boss-undead + .mechs{margin-top:40px}
+.boss-undead .boss-art::before{border-color:rgba(139,92,246,.35)}
+.boss-undead .boss-art::after{border-color:rgba(167,139,250,.25)}
+.boss-undead .boss-art img{filter:drop-shadow(0 0 40px rgba(139,92,246,.45))}
+.boss-undead .boss-title{color:#d8c7ff;text-shadow:0 0 30px rgba(139,92,246,.45)}
+.boss-undead .boss-sub{color:#a78bfa}
+.boss-undead .hud{border-color:rgba(139,92,246,.32);background:rgba(8,4,16,.55)}
+.boss-undead .hud .hp i{background:linear-gradient(90deg,#7c3aed,#c4b5fd)}
+.boss-undead .phase{border-top-color:#8b5cf6}
+.boss-undead .phase small{color:#a78bfa}
+.boss-undead .mech{border-color:rgba(139,92,246,.22)}
+.boss-undead .mech h5{color:#d8c7ff}
+.boss-undead .mech::after{color:rgba(139,92,246,.12)}
+.boss-undead .loot span{border-color:rgba(167,139,250,.35);color:#d8c7ff}
 
 /* food */
 #food{background:linear-gradient(180deg,var(--ink),#11140f)}
@@ -245,6 +261,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
   .hero-card.flip .pic{order:0}
   .pic{min-height:320px}.pic img{max-height:340px}
   .boss-main,.eco{grid-template-columns:1fr}
+  .boss-main.flip .boss-art{order:0}
   .boss-art{max-width:460px;margin:0 auto;width:100%}
   .mechs{grid-template-columns:1fr}
   .road,.timeline{grid-template-columns:1fr 1fr}
@@ -254,14 +271,13 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
   .nav ul{display:none}
   .hero{padding-top:84px}
   .eyebrow{letter-spacing:.18em;font-size:11px}
-  .trio img{max-width:40%;height:auto!important;max-height:88%}
-  .trio img:nth-child(1),.trio img:nth-child(3){max-width:34%}
+  .trio img{max-width:25%;height:auto!important;max-height:88%}
+  .trio img:nth-child(1),.trio img:nth-child(4){max-width:22%}
   .stat{padding-right:16px;margin-right:16px}.stat strong{font-size:30px}
   .sec-head{grid-template-columns:1fr}.sec-head .num{grid-row:auto;font-size:64px}
   .skills{grid-template-columns:repeat(2,1fr)}
   .skill:last-child{grid-column:span 2}
   .bars{grid-template-columns:1fr}
-  .gif-strip{grid-template-columns:1fr}.gif-strip img{width:100%}
   .phases{grid-template-columns:1fr}
   .plants{grid-template-columns:repeat(2,1fr)}
   .road,.timeline{grid-template-columns:1fr}
@@ -279,7 +295,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <body>
 
 <header class="nav" id="nav">
-  <a class="brand" href="#top"><i aria-hidden="true"></i>剑与青铜</a>
+  <a class="brand" href="#top"><i aria-hidden="true"></i>荒原百味录</a>
   <ul>
     <li><a href="#heroes">角色志</a></li>
     <li><a href="#boss">强敌录</a></li>
@@ -294,23 +310,24 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
   <div class="hero-in">
     <div>
       <div class="eyebrow">Don't Starve Together · Large Mod Concept</div>
-      <h1>剑与<em>×</em>青铜</h1>
-      <p class="tag">一部面向 <b>4–5 人联机开荒</b> 的饥荒联机版大型扩展。<b>西幻剑与魔法</b> 的职业小队，迎战 <b>东方上古青铜神话</b> 的凶兽，再用一口铁锅炒出 <b>中华人间烟火</b>。</p>
+      <h1>荒原<em>·</em>百味录</h1>
+      <p class="tag">一部面向 <b>4–5 人联机开荒</b> 的饥荒联机版大型扩展。<b>西幻剑与魔法</b> 的职业小队，迎战 <b>东方上古凶兽与荒冢尸潮</b>，再用一口铁锅炒出 <b>中华人间烟火</b>。</p>
       <div class="stats">
-        <div class="stat"><strong>3</strong><span>可玩角色</span></div>
-        <div class="stat"><strong>15</strong><span>主动技能</span></div>
+        <div class="stat"><strong>4</strong><span>可玩角色</span></div>
+        <div class="stat"><strong>25</strong><span>主动技能</span></div>
         <div class="stat"><strong>26</strong><span>原创料理</span></div>
-        <div class="stat"><strong>1</strong><span>原型 Boss</span></div>
+        <div class="stat"><strong>2</strong><span>已实装 Boss</span></div>
       </div>
       <div class="cta">
         <a class="btn pri" href="#heroes">认识小队 →</a>
-        <a class="btn ghost" href="#boss">直面炎饕</a>
+        <a class="btn ghost" href="#boss">查看强敌</a>
       </div>
       <p class="ver"><b>●</b> v0.1.0 原型 · 概念宣传页，所有内容以实际游戏版本为准</p>
     </div>
     <div class="trio">
       <img src="assets/portrait_crimson.webp" alt="猩红巨剑骑士">
       <img src="assets/portrait_lothric.webp" alt="洛斯里克圣骑士">
+      <img src="assets/portrait_krina.png" alt="月光魔法师 · 克里纳">
       <img src="assets/portrait_ranger.webp" alt="幽林猎影游侠">
     </div>
   </div>
@@ -323,14 +340,14 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
     <div class="sec-head rv">
       <span class="num">I</span>
       <h2>角色志</h2>
-      <p>三位已实装角色，各有独立的数值、专属武器和五个主动技能。按键施放，有动作有特效，不靠站桩互砍。</p>
+      <p>四位已实装角色，各有独立的数值、专属武器和主动技能。按键施放，有动作有特效，不靠站桩互砍。</p>
     </div>
 
     <article class="hero-card rv" data-c="lothric">
       <div class="pic"><span class="idx">01</span><img src="assets/portrait_lothric.webp" alt="洛斯里克圣骑士立绘" loading="lazy"></div>
       <div class="info">
         <h3>洛斯里克圣骑士</h3>
-        <div class="en">Palodin of Lothric</div>
+        <div class="en">Paladin of Lothric</div>
         <div class="role"><span>前排</span><span>圣光</span><span>辅助治疗</span></div>
         <p class="quote">「以圣光为誓，此剑守护身后之人。」</p>
         <p>挥舞双手巨剑的圣职骑士。既能顶在最前面，也能用圣域与圣疗把队伍从团灭边缘拉回来。</p>
@@ -372,10 +389,6 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
           <button class="skill" data-src="assets/skill_crimson_4.webp"><img src="assets/skill_crimson_4.webp" alt="" loading="lazy"><span><kbd>V</kbd>瞬闪居合</span></button>
           <button class="skill" data-src="assets/skill_crimson_5.webp"><img src="assets/skill_crimson_5.webp" alt="" loading="lazy"><span><kbd>R</kbd>插剑裂域</span></button>
         </div>
-        <div class="gif-strip">
-          <img src="assets/gif_crimson_domain.gif" alt="插剑裂域实机动图" loading="lazy">
-          <p><b>R · 插剑裂域</b>实机动图。巨剑贯地，裂纹沿地面扩散，范围内的敌人都会被卷进来。</p>
-        </div>
         <a class="more" href="../characters/crimson_knight.html">完整角色说明 →</a>
       </div>
     </article>
@@ -405,6 +418,31 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       </div>
     </article>
 
+    <article class="hero-card flip rv" data-c="krina">
+      <div class="pic"><span class="idx">04</span><img src="assets/portrait_krina.png" alt="月光魔法师 · 克里纳立绘" loading="lazy"></div>
+      <div class="info">
+        <h3>月光魔法师 · 克里纳</h3>
+        <div class="en">Krina · Moonlight Mage</div>
+        <div class="role"><span>轻装法袍</span><span>远程爆发</span><span>月能施法</span></div>
+        <p class="quote">「聆听苍穹的呼唤——天月坠落。」</p>
+        <p>头戴星月尖帽、银白双马尾的月光魔法师。通过饥荒原生技能树逐步解锁十大月光魔法，Z / X 切换法术，R 或持杖右键朝鼠标位置施放；传奇禁咒「天月坠落」能让整片天幕化作星月深蓝。</p>
+        <div class="bars">
+          <div class="bar"><label>生命<b>115</b></label><div><i style="--v:46%"></i></div></div>
+          <div class="bar"><label>饥饿<b>135</b></label><div><i style="--v:54%"></i></div></div>
+          <div class="bar"><label>理智<b>220</b></label><div><i style="--v:88%"></i></div></div>
+        </div>
+        <ul class="traits"><li>0.65× 物理倍率</li><li>150 点月能池</li><li>10 大月光魔法</li><li>原生技能树</li></ul>
+        <div class="skills" data-hero="月光魔法师 · 克里纳">
+          <button class="skill" data-src="assets/skill_krina_1.png"><img src="assets/skill_krina_1.png" alt="" loading="lazy"><span><kbd>基础</kbd>月光飞弹</span></button>
+          <button class="skill" data-src="assets/skill_krina_2.png"><img src="assets/skill_krina_2.png" alt="" loading="lazy"><span><kbd>初级</kbd>月霜新星</span></button>
+          <button class="skill" data-src="assets/skill_krina_3.png"><img src="assets/skill_krina_3.png" alt="" loading="lazy"><span><kbd>中级</kbd>新月弧刃</span></button>
+          <button class="skill" data-src="assets/skill_krina_4.png"><img src="assets/skill_krina_4.png" alt="" loading="lazy"><span><kbd>高级</kbd>星辰月雨</span></button>
+          <button class="skill" data-src="assets/skill_krina_5.png"><img src="assets/skill_krina_5.png" alt="" loading="lazy"><span><kbd>传奇</kbd>天月坠落</span></button>
+        </div>
+        <a class="more" href="../characters/krina.html">完整角色说明 →</a>
+      </div>
+    </article>
+
     <div class="rv">
       <p style="color:var(--mute);margin-bottom:14px;letter-spacing:.1em">后续规划中的五个席位 <span class="pill plan">规划中</span></p>
       <div class="roster-next">
@@ -420,12 +458,12 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
     <div class="sec-head rv">
       <span class="num">II</span>
       <h2>强敌录</h2>
-      <p>Boss 不是血厚的木桩。破防、反制、献祭，每一场战斗都要求小队分工配合。</p>
+      <p>两位已实装 Boss，风格截然不同：炼狱炎饕考验反制与献祭，荒冢尸潮考验优先斩首与清场节奏。破防、反制、献祭，每一场战斗都要求小队分工配合。</p>
     </div>
     <div class="boss-main">
       <div class="boss-art rv"><img src="assets/boss_taotie_large.webp" alt="炼狱炎饕"></div>
       <div class="rv">
-        <span class="pill live">原型已实装</span> <span class="pill hot">T2 · 开放生态柱石</span>
+        <span class="pill live">已实装</span> <span class="pill hot">T2 · 开放生态柱石</span>
         <h3 class="boss-title" style="margin-top:14px">炼狱炎饕</h3>
         <div class="boss-sub">Infernal Taotie</div>
         <p style="margin-top:14px">被一锅辣菜从青铜祭鼎中唤醒的暴食凶兽。它会把地上的食物连同玩家一起吸过去，吞一口就回一大截血。</p>
@@ -449,17 +487,44 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       <div class="mech rv" data-n="03"><img src="assets/boss_altar.webp" alt="" loading="lazy"><h5>青铜祭鼎 · 献祭</h5><p>在饕餮青铜祭鼎前献上辣菜即可召唤炎饕。什么时候开打，由小队自己决定。</p></div>
     </div>
 
+    <div class="boss-main boss-undead flip">
+      <div class="boss-art rv"><img src="assets/boss_grave_tide.png" alt="荒冢尸潮 · 尸巫"></div>
+      <div class="rv">
+        <span class="pill live">已实装</span> <span class="pill hot">T2 · 开放生态柱石</span>
+        <h3 class="boss-title" style="margin-top:14px">荒冢尸潮</h3>
+        <div class="boss-sub">Grave Tide</div>
+        <p style="margin-top:14px">在乱葬岗献上一块骨片，泥土便会剧烈翻涌——行尸、疾尸、幽魂与尸巫成群破土而出。只要尸巫还站着，倒下的不死生物就会不断爬起；优先斩首尸巫，才能让尸潮真正平息。</p>
+        <div class="hud" aria-hidden="true">
+          <div class="row"><span>荒冢尸潮 · 尸巫</span><span>P1 群尸号令</span></div>
+          <div class="hp"><i></i></div>
+          <div class="stag"><i></i></div>
+          <div class="row" style="margin:6px 0 0"><span>群体复活 · 击杀尸巫终结</span><span>同伴倒下 → 全群激怒加速</span></div>
+        </div>
+        <div class="phases">
+          <div class="phase"><small>PHASE 1</small><h4>群尸号令</h4><p>尸巫引导唤尸术，行尸与疾尸轮番扑咬，幽魂只吃一半物理伤害。</p></div>
+          <div class="phase"><small>核心机制</small><h4>斩首与压制</h4><p>优先击杀尸巫，尸群便不再爬起或复活；队友倒下会让尸群短暂激怒加速。</p></div>
+        </div>
+        <div class="loot"><span>腐骨</span><span>幽魂精华</span><span>尸巫残卷</span></div>
+      </div>
+    </div>
+
+    <div class="mechs boss-undead">
+      <div class="mech rv" data-n="01"><img src="assets/boss_grave_mound.png" alt="" loading="lazy"><h5>乱葬岗 · 唤醒</h5><p>在坟土前献祭一块骨片即可惊动地下的尸群。尸潮规模按联机人数缩放：2 人基准 6 只，每多 2 人 +1，上限 8 只。</p></div>
+      <div class="mech rv" data-n="02"><h5>尸巫 · 唤尸术</h5><p>尸巫存活时，倒下的行尸会重新爬起并恢复 50% 生命。先集火尸巫，否则场面永远清不干净。</p></div>
+      <div class="mech rv" data-n="03"><h5>幽魂与激怒 · 应对</h5><p>幽魂只受一半物理伤害，交给法术处理；同伴倒下会激怒全群加速 4 秒，稳住血量比贪输出更重要。</p></div>
+    </div>
+
     <div class="pyramid rv">
       <h3>十四席强敌金字塔</h3>
-      <p>从野外先锋到终局王座，按强度分为四层。高亮为已实装原型，其余为规划中。</p>
+      <p>从野外先锋到终局王座，按强度分为四层。高亮为已实装 Boss，其余为规划中。</p>
       <div class="tier-label">T4 · 终局王座</div>
       <div class="tier"><div class="t">洛斯里克堕落圣王</div><div class="t">太古饕餮祖神 · 隐藏</div></div>
       <div class="tier-label">T3 · 35 天周期天灾</div>
-      <div class="tier"><div class="t">失落骑士先锋军 · D35</div><div class="t">赤渊灾厄龙兽 · D70</div><div class="t">双界裂隙双子 · D105</div></div>
+      <div class="tier"><div class="t">蚀日金乌 · D35</div><div class="t">赤渊灾厄龙兽 · D70</div><div class="t">双界裂隙双子 · D105</div></div>
       <div class="tier-label">T2 · 开放生态柱石</div>
-      <div class="tier"><div class="t got">炼狱炎饕</div><div class="t">霜冠骑士长</div><div class="t">万果母树·丰饶之灵</div><div class="t">雷鸣剑圣</div><div class="t">玄冥青铜巨龟</div></div>
+      <div class="tier"><div class="t got">炼狱炎饕</div><div class="t got">荒冢尸潮</div><div class="t">万果母树·丰饶之灵</div><div class="t">雷鸣剑圣</div><div class="t">玄冥青铜巨龟</div></div>
       <div class="tier-label">T1 · 野外先锋领主</div>
-      <div class="tier"><div class="t">残甲骑士斥候</div><div class="t">腐果古树精</div><div class="t">青铜镇墓傀儡</div><div class="t">暗沼毒蛙王</div></div>
+      <div class="tier"><div class="t">铁棘独角犀王</div><div class="t">腐果古树精</div><div class="t">青铜镇墓傀儡</div><div class="t">暗沼毒蛙王</div></div>
     </div>
   </div>
 </section>
@@ -518,13 +583,13 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       <p>当前处于 Phase 0：先把角色小队打磨扎实，再逐步铺开生态、NPC 和 Boss 池。下面的数字是现状与目标的对照。</p>
     </div>
     <div class="road rv">
-      <div><div class="k">3<small> / 8</small></div><h4>可玩角色</h4><p>圣骑士、巨剑骑士、游侠已实装。</p><div class="meter"><i style="--v:37.5%"></i></div></div>
-      <div><div class="k">1<small> / 14</small></div><h4>Boss 金字塔</h4><p>炼狱炎饕为首个原型。</p><div class="meter"><i style="--v:7%"></i></div></div>
+      <div><div class="k">4<small> / 8</small></div><h4>可玩角色</h4><p>圣骑士、巨剑骑士、游侠与月光法师已实装。</p><div class="meter"><i style="--v:50%"></i></div></div>
+      <div><div class="k">2<small> / 14</small></div><h4>Boss 金字塔</h4><p>炼狱炎饕、荒冢尸潮已实装。</p><div class="meter"><i style="--v:14%"></i></div></div>
       <div><div class="k">0<small> / 4</small></div><h4>核心 NPC</h4><p>老骑士铁匠、流亡御厨、青铜守鼎人、游方奇货商。</p><div class="meter"><i style="--v:0%"></i></div></div>
       <div><div class="k">35<small> 天</small></div><h4>周期天灾</h4><p>每 35 天强敌降临，提前 3 天天象预警（可配置 30/35/40）。</p><div class="meter"><i style="--v:0%"></i></div></div>
     </div>
     <div class="timeline rv">
-      <div class="now"><b>角色小队</b>3 位角色与技能、料理与作物、炎饕原型。进行中。</div>
+      <div class="now"><b>角色小队</b>4 位角色与技能、料理与作物、炼狱炎饕与荒冢尸潮两位 Boss。进行中。</div>
       <div><b>生态与天灾框架</b>果树与植物、35 天强敌导演系统。</div>
       <div><b>NPC 与据点</b>铁匠、御厨、守鼎人、奇货商。</div>
       <div><b>T1–T4 强敌</b>逐步扩充 Boss 池，直至终局王座。</div>
@@ -535,11 +600,9 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <div>剑与青铜（暂定名）· 饥荒联机版大型 Mod 概念宣传页 · v0.1.0<br>非官方粉丝作品，与 Klei Entertainment 无关联。页面内容为开发中原型，最终以游戏内为准。</div>
+    <div>荒原百味录（暂定名）· 饥荒联机版大型 Mod 概念宣传页 · v0.1.0<br>非官方粉丝作品，与 Klei Entertainment 无关联。页面内容为开发中原型，最终以游戏内为准。</div>
     <nav>
-      <a href="https://github.com/zxy393360027/dont_starve">GitHub 仓库</a>
-      <a href="../MASTER_PLAN.html">总体蓝图</a>
-      <a href="../CHARACTERS_PLAN.html">角色规划</a>
+      <a href="https://github.com/zxy393360027/dont_starve_docs">站点仓库</a>
     </nav>
   </div>
 </footer>
