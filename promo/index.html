@@ -43,7 +43,7 @@ a{color:inherit}
 #embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;max-width:1320px;margin:0 auto;width:100%}
 .eyebrow{font-family:var(--latin);letter-spacing:.42em;font-size:13px;color:var(--gold);text-transform:uppercase}
-.hero h1{font-size:clamp(54px,8.6vw,128px);line-height:1.02;font-weight:900;letter-spacing:.06em;margin:18px 0 10px;
+.hero h1{font-size:clamp(46px,6.6vw,108px);white-space:nowrap;line-height:1.02;font-weight:900;letter-spacing:.06em;margin:18px 0 10px;
   background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) 55%,var(--gold-lo) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
   text-shadow:0 0 60px rgba(201,164,92,.15)}
 .hero h1 em{font-style:normal;font-family:var(--kai);font-size:.5em;vertical-align:middle;color:var(--ember);-webkit-text-fill-color:var(--ember);margin:0 .15em}
@@ -66,10 +66,10 @@ a{color:inherit}
   background:radial-gradient(circle,rgba(224,84,44,.28) 0%,rgba(201,164,92,.10) 40%,transparent 68%)}
 .trio::after{content:"";position:absolute;left:8%;right:8%;bottom:4%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 .trio img{position:relative;min-width:0;height:88%;width:auto;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7));animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}
-.trio img:nth-child(1){height:78%;margin-right:-5%;animation-delay:.25s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.88)}
-.trio img:nth-child(2){height:86%;z-index:2;margin-right:-4%;animation-delay:.05s}
-.trio img:nth-child(3){height:86%;z-index:2;margin-left:-4%;animation-delay:.2s}
-.trio img:nth-child(4){height:78%;margin-left:-4%;animation-delay:.45s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.88)}
+.trio img{max-width:22%;margin:0 -3%}
+.trio img:nth-child(1),.trio img:nth-child(6){height:66%;animation-delay:.45s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.8)}
+.trio img:nth-child(2),.trio img:nth-child(5){height:76%;z-index:1;animation-delay:.25s;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7)) brightness(.9)}
+.trio img:nth-child(3),.trio img:nth-child(4){height:86%;z-index:2;animation-delay:.05s}
 @keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 .scroll-hint{position:relative;z-index:1;justify-self:center;font-family:var(--latin);letter-spacing:.5em;font-size:11px;color:var(--mute);text-align:center}
 .scroll-hint::after{content:"";display:block;width:1px;height:42px;margin:10px auto 0;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite}
@@ -95,6 +95,9 @@ section.block{padding:clamp(80px,11vw,150px) clamp(16px,5vw,64px);position:relat
 .hero-card[data-c=crimson]{--acc:#d24a3a}
 .hero-card[data-c=ranger]{--acc:#7fae7a}
 .hero-card[data-c=krina]{--acc:#c084fc}
+.hero-card[data-c=haki]{--acc:#e23b4e}
+.hero-card[data-c=witcher]{--acc:#c9ced6}
+.hero-card[data-c=haki] .skill img,.hero-card[data-c=witcher] .skill img{object-fit:contain;padding:10px 10px 28px;opacity:.95}
 .hero-card[data-c=krina] .skill{background:radial-gradient(circle at 50% 38%,#2b2352 0%,#15121f 62%,#090b10 100%)}
 .hero-card[data-c=krina] .skill img{object-fit:contain;padding:14px 16px 30px;opacity:.95;filter:drop-shadow(0 0 16px rgba(192,132,252,.35))}
 .pic{position:relative;display:flex;align-items:flex-end;justify-content:center;min-height:420px;
@@ -169,6 +172,20 @@ section.block{padding:clamp(80px,11vw,150px) clamp(16px,5vw,64px);position:relat
 .tier .t{flex:0 1 210px;padding:12px 10px;text-align:center;font-size:14px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--mute);line-height:1.4}
 .tier .t.got{border-color:var(--ember);color:#f4c9a4;background:rgba(224,84,44,.14)}
 .tier .t.got::after{content:"已实装";display:block;font-size:11px;color:var(--ember);letter-spacing:.12em}
+.bestiary-head{margin-top:110px;text-align:center}
+.bestiary-head h3{font-size:clamp(26px,3vw,36px);letter-spacing:.16em}
+.bestiary-head p{color:var(--mute);font-size:14px;max-width:40em;margin:6px auto 0}
+.bestiary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.beast{--bc:var(--gold);position:relative;padding:20px 20px 18px;background:linear-gradient(180deg,color-mix(in srgb,var(--bc) 10%,transparent),rgba(0,0,0,.35) 45%);border:1px solid color-mix(in srgb,var(--bc) 30%,transparent);border-top:2px solid var(--bc)}
+.beast-art{height:190px;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:12px;background:radial-gradient(ellipse at 50% 70%,color-mix(in srgb,var(--bc) 22%,transparent),transparent 65%)}
+.beast-art img{max-height:180px;max-width:100%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(0,0,0,.7));transition:transform .4s}
+.beast:hover .beast-art img{transform:scale(1.05) translateY(-4px)}
+.beast-meta{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--bc)}
+.beast h4{font-size:22px;letter-spacing:.1em;margin-top:6px;line-height:1.3}
+.beast-en{font-family:var(--latin);font-style:italic;font-size:14px;color:var(--mute)}
+.beast p{font-size:13.5px;color:var(--mute);margin-top:10px}
+.beast-loot{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--gold-hi);letter-spacing:.04em}
+.beast-loot::before{content:"掉落 ";color:var(--mute)}
 .tier-label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--gold);margin-top:8px}
 .boss-main.flip .boss-art{order:2}
 .boss-main.boss-undead{margin-top:100px}
@@ -264,6 +281,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
   .boss-main.flip .boss-art{order:0}
   .boss-art{max-width:460px;margin:0 auto;width:100%}
   .mechs{grid-template-columns:1fr}
+  .bestiary{grid-template-columns:repeat(2,minmax(0,1fr))}
   .road,.timeline{grid-template-columns:1fr 1fr}
   .roster-next{grid-template-columns:repeat(3,1fr)}
 }
@@ -271,8 +289,8 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
   .nav ul{display:none}
   .hero{padding-top:84px}
   .eyebrow{letter-spacing:.18em;font-size:11px}
-  .trio img{max-width:25%;height:auto!important;max-height:88%}
-  .trio img:nth-child(1),.trio img:nth-child(4){max-width:22%}
+  .trio img{max-width:20%;height:auto!important;max-height:86%;margin:0 -2%}
+  .bestiary{grid-template-columns:1fr}
   .stat{padding-right:16px;margin-right:16px}.stat strong{font-size:30px}
   .sec-head{grid-template-columns:1fr}.sec-head .num{grid-row:auto;font-size:64px}
   .skills{grid-template-columns:repeat(2,1fr)}
@@ -311,12 +329,12 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
     <div>
       <div class="eyebrow">Don't Starve Together · Large Mod Concept</div>
       <h1>荒原<em>·</em>百味录</h1>
-      <p class="tag">一部面向 <b>4–5 人联机开荒</b> 的饥荒联机版大型扩展。<b>西幻剑与魔法</b> 的职业小队，迎战 <b>东方上古凶兽与荒冢尸潮</b>，再用一口铁锅炒出 <b>中华人间烟火</b>。</p>
+      <p class="tag">一部面向 <b>4–5 人联机开荒</b> 的饥荒联机版大型扩展。<b>西幻剑与魔法</b> 的职业小队，迎战 <b>上古凶兽、沉船魔蟹与霜骸骨龙</b>，再用一口铁锅炒出 <b>中华人间烟火</b>。</p>
       <div class="stats">
-        <div class="stat"><strong>4</strong><span>可玩角色</span></div>
-        <div class="stat"><strong>25</strong><span>主动技能</span></div>
+        <div class="stat"><strong>6</strong><span>可玩角色</span></div>
+        <div class="stat"><strong>8</strong><span>已实装 Boss</span></div>
         <div class="stat"><strong>26</strong><span>原创料理</span></div>
-        <div class="stat"><strong>2</strong><span>已实装 Boss</span></div>
+        <div class="stat"><strong>9</strong><span>大灶饭食</span></div>
       </div>
       <div class="cta">
         <a class="btn pri" href="#heroes">认识小队 →</a>
@@ -325,10 +343,12 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       <p class="ver"><b>●</b> v0.1.0 原型 · 概念宣传页，所有内容以实际游戏版本为准</p>
     </div>
     <div class="trio">
+      <img src="assets/portrait_ranger.webp" alt="幽林猎影游侠">
+      <img src="assets/portrait_haki.webp" alt="霸枪浪客">
       <img src="assets/portrait_crimson.webp" alt="猩红巨剑骑士">
       <img src="assets/portrait_lothric.webp" alt="洛斯里克圣骑士">
+      <img src="assets/portrait_witcher.webp" alt="白狼猎魔人">
       <img src="assets/portrait_krina.png" alt="月光魔法师 · 克里纳">
-      <img src="assets/portrait_ranger.webp" alt="幽林猎影游侠">
     </div>
   </div>
   <div class="scroll-hint">SCROLL</div>
@@ -340,7 +360,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
     <div class="sec-head rv">
       <span class="num">I</span>
       <h2>角色志</h2>
-      <p>四位已实装角色，各有独立的数值、专属武器和主动技能。按键施放，有动作有特效，不靠站桩互砍。</p>
+      <p>六位已实装角色，各有独立的数值、专属武器和主动技能。技能按键统一为 Z / X / V / R / T 五个槽位（可在 Mod 设置里改），武器右键固定。</p>
     </div>
 
     <article class="hero-card rv" data-c="lothric">
@@ -361,7 +381,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
           <button class="skill" data-src="assets/skill_lothric_1.webp"><img src="assets/skill_lothric_1.webp" alt="" loading="lazy"><span><kbd>右键</kbd>狮子斩</span></button>
           <button class="skill" data-src="assets/skill_lothric_2.webp"><img src="assets/skill_lothric_2.webp" alt="" loading="lazy"><span><kbd>Z</kbd>奉献圣域</span></button>
           <button class="skill" data-src="assets/skill_lothric_3.webp"><img src="assets/skill_lothric_3.webp" alt="" loading="lazy"><span><kbd>X</kbd>圣疗术</span></button>
-          <button class="skill" data-src="assets/skill_lothric_4.webp"><img src="assets/skill_lothric_4.webp" alt="" loading="lazy"><span><kbd>C</kbd>天罚圣枪</span></button>
+          <button class="skill" data-src="assets/skill_lothric_4.webp"><img src="assets/skill_lothric_4.webp" alt="" loading="lazy"><span><kbd>V</kbd>天罚圣枪</span></button>
           <button class="skill" data-src="assets/skill_lothric_5.webp"><img src="assets/skill_lothric_5.webp" alt="" loading="lazy"><span><kbd>R</kbd>至圣斩</span></button>
         </div>
         <a class="more" href="../characters/lothric_knight.html">完整角色说明 →</a>
@@ -381,11 +401,11 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
           <div class="bar"><label>饥饿<b>175</b></label><div><i style="--v:70%"></i></div></div>
           <div class="bar"><label>理智<b>150</b></label><div><i style="--v:60%"></i></div></div>
         </div>
-        <ul class="traits"><li>25% 减伤</li><li>1.15× 攻击</li><li>1.1× 饥饿消耗</li></ul>
+        <ul class="traits"><li>25% 减伤</li><li>1.1× 攻击</li><li>1.1× 饥饿消耗</li></ul>
         <div class="skills" data-hero="猩红巨剑骑士">
           <button class="skill" data-src="assets/skill_crimson_1.webp"><img src="assets/skill_crimson_1.webp" alt="" loading="lazy"><span><kbd>Z</kbd>旋风斩</span></button>
           <button class="skill" data-src="assets/skill_crimson_2.webp"><img src="assets/skill_crimson_2.webp" alt="" loading="lazy"><span><kbd>X</kbd>四光连斩</span></button>
-          <button class="skill" data-src="assets/skill_crimson_3.webp"><img src="assets/skill_crimson_3.webp" alt="" loading="lazy"><span><kbd>C</kbd>狮子斩</span></button>
+          <button class="skill" data-src="assets/skill_crimson_3.webp"><img src="assets/skill_crimson_3.webp" alt="" loading="lazy"><span><kbd>右键</kbd>狮子斩</span></button>
           <button class="skill" data-src="assets/skill_crimson_4.webp"><img src="assets/skill_crimson_4.webp" alt="" loading="lazy"><span><kbd>V</kbd>瞬闪居合</span></button>
           <button class="skill" data-src="assets/skill_crimson_5.webp"><img src="assets/skill_crimson_5.webp" alt="" loading="lazy"><span><kbd>R</kbd>插剑裂域</span></button>
         </div>
@@ -410,8 +430,8 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
         <div class="skills" data-hero="幽林猎影游侠">
           <button class="skill" data-src="assets/skill_ranger_1.webp"><img src="assets/skill_ranger_1.webp" alt="" loading="lazy"><span><kbd>Z</kbd>猎魂矢</span></button>
           <button class="skill" data-src="assets/skill_ranger_2.webp"><img src="assets/skill_ranger_2.webp" alt="" loading="lazy"><span><kbd>X</kbd>扇影三连矢</span></button>
-          <button class="skill" data-src="assets/skill_ranger_3.webp"><img src="assets/skill_ranger_3.webp" alt="" loading="lazy"><span><kbd>C</kbd>影袭双刃斩</span></button>
-          <button class="skill" data-src="assets/skill_ranger_4.webp"><img src="assets/skill_ranger_4.webp" alt="" loading="lazy"><span><kbd>V</kbd>影刃七连乱舞</span></button>
+          <button class="skill" data-src="assets/skill_ranger_3.webp"><img src="assets/skill_ranger_3.webp" alt="" loading="lazy"><span><kbd>V</kbd>影袭双刃斩</span></button>
+          <button class="skill" data-src="assets/skill_ranger_4.webp"><img src="assets/skill_ranger_4.webp" alt="" loading="lazy"><span><kbd>R</kbd>影刃七连乱舞</span></button>
           <button class="skill" data-src="assets/skill_ranger_5.webp"><img src="assets/skill_ranger_5.webp" alt="" loading="lazy"><span><kbd>工具</kbd>涂毒与战术陷阱</span></button>
         </div>
         <a class="more" href="../characters/shadow_ranger.html">完整角色说明 →</a>
@@ -424,7 +444,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
         <h3>月光魔法师 · 克里纳</h3>
         <div class="en">Krina · Moonlight Mage</div>
         <div class="role"><span>轻装法袍</span><span>远程爆发</span><span>月能施法</span></div>
-        <p class="quote">「聆听苍穹的呼唤——天月坠落。」</p>
+        <p class="quote">「愿银白的月辉，温柔地指引每一场漫漫长夜。」</p>
         <p>头戴星月尖帽、银白双马尾的月光魔法师。通过饥荒原生技能树逐步解锁十大月光魔法，Z / X 切换法术，R 或持杖右键朝鼠标位置施放；传奇禁咒「天月坠落」能让整片天幕化作星月深蓝。</p>
         <div class="bars">
           <div class="bar"><label>生命<b>115</b></label><div><i style="--v:46%"></i></div></div>
@@ -443,10 +463,58 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       </div>
     </article>
 
+    <article class="hero-card rv" data-c="haki">
+      <div class="pic"><span class="idx">05</span><img src="assets/portrait_haki.webp" alt="霸枪浪客立绘" loading="lazy"></div>
+      <div class="info">
+        <h3>霸枪浪客</h3>
+        <div class="en">The Conqueror's Lancer</div>
+        <div class="role"><span>轻装长枪</span><span>高机动</span><span>霸气资源</span></div>
+        <p class="quote">「这一枪，连天空也一并撕裂！」</p>
+        <p>缠绕黑红霸王色闪电的长枪浪客。普攻和枪尖甜区命中积攒霸气，霸气越满越能打也越抗揍；终极技「神避·极意一闪」会一口气烧掉全部霸气。</p>
+        <div class="bars">
+          <div class="bar"><label>生命<b>165</b></label><div><i style="--v:66%"></i></div></div>
+          <div class="bar"><label>饥饿<b>160</b></label><div><i style="--v:64%"></i></div></div>
+          <div class="bar"><label>理智<b>160</b></label><div><i style="--v:64%"></i></div></div>
+        </div>
+        <ul class="traits"><li>1.1× 移速</li><li>霸气上限 120</li><li>20 / 50 / 100 霸气：最高 +25% 攻击、35% 减伤</li><li>右键 裂空一枪</li></ul>
+        <div class="skills" data-hero="霸枪浪客">
+          <button class="skill" data-src="assets/skill_haki_1.webp"><img src="assets/skill_haki_1.webp" alt="" loading="lazy"><span><kbd>Z</kbd>暴雨连突刺</span></button>
+          <button class="skill" data-src="assets/skill_haki_2.webp"><img src="assets/skill_haki_2.webp" alt="" loading="lazy"><span><kbd>X</kbd>霸王色震慑</span></button>
+          <button class="skill" data-src="assets/skill_haki_3.webp"><img src="assets/skill_haki_3.webp" alt="" loading="lazy"><span><kbd>V</kbd>惊雷贯穿突进</span></button>
+          <button class="skill" data-src="assets/skill_haki_4.webp"><img src="assets/skill_haki_4.webp" alt="" loading="lazy"><span><kbd>T</kbd>霸王坠枪·天雷落</span></button>
+          <button class="skill" data-src="assets/skill_haki_5.webp"><img src="assets/skill_haki_5.webp" alt="" loading="lazy"><span><kbd>R</kbd>神避·极意一闪</span></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="hero-card flip rv" data-c="witcher">
+      <div class="pic"><span class="idx">06</span><img src="assets/portrait_witcher.webp" alt="白狼猎魔人立绘" loading="lazy"></div>
+      <div class="info">
+        <h3>白狼猎魔人</h3>
+        <div class="en">The White Wolf Witcher</div>
+        <div class="role"><span>近战双剑</span><span>法印</span><span>Boss 针对</span></div>
+        <p class="quote">「钢剑斩凡躯，银剑诛邪魔。」</p>
+        <p>开局背着钢、银两把剑：钢剑对付野兽和机械，银剑专斩怪物、亡灵与 Boss。四种法印消耗活力，剑技只走冷却；再按对手涂上对应剑油，伤害再加三成。</p>
+        <div class="bars">
+          <div class="bar"><label>生命<b>160</b></label><div><i style="--v:64%"></i></div></div>
+          <div class="bar"><label>饥饿<b>150</b></label><div><i style="--v:60%"></i></div></div>
+          <div class="bar"><label>理智<b>150</b></label><div><i style="--v:60%"></i></div></div>
+        </div>
+        <ul class="traits"><li>1.08× 移速</li><li>活力 100 · 法印耗 75</li><li>3 种剑油 +30%（180 秒）</li><li>G / 右键 怒气爆发</li></ul>
+        <div class="skills" data-hero="白狼猎魔人">
+          <button class="skill" data-src="assets/skill_witcher_1.webp"><img src="assets/skill_witcher_1.webp" alt="" loading="lazy"><span><kbd>Z</kbd>阿尔德法印</span></button>
+          <button class="skill" data-src="assets/skill_witcher_2.webp"><img src="assets/skill_witcher_2.webp" alt="" loading="lazy"><span><kbd>X</kbd>伊格尼法印</span></button>
+          <button class="skill" data-src="assets/skill_witcher_3.webp"><img src="assets/skill_witcher_3.webp" alt="" loading="lazy"><span><kbd>V</kbd>昆恩护盾</span></button>
+          <button class="skill" data-src="assets/skill_witcher_4.webp"><img src="assets/skill_witcher_4.webp" alt="" loading="lazy"><span><kbd>T</kbd>亚登陷阱阵</span></button>
+          <button class="skill" data-src="assets/skill_witcher_5.webp"><img src="assets/skill_witcher_5.webp" alt="" loading="lazy"><span><kbd>R</kbd>狼派剑舞</span></button>
+        </div>
+      </div>
+    </article>
+
     <div class="rv">
-      <p style="color:var(--mute);margin-bottom:14px;letter-spacing:.1em">后续规划中的五个席位 <span class="pill plan">规划中</span></p>
+      <p style="color:var(--mute);margin-bottom:14px;letter-spacing:.1em">后续规划中的四个席位 <span class="pill plan">规划中</span></p>
       <div class="roster-next">
-        <div>猎龙枪骑</div><div>奥术大法师</div><div>猎魔人</div><div>战歌吟游诗人</div><div>死灵镰刀使</div>
+        <div>猎龙枪骑</div><div>奥术大法师</div><div>战歌吟游诗人</div><div>死灵镰刀使</div>
       </div>
     </div>
   </div>
@@ -458,12 +526,12 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
     <div class="sec-head rv">
       <span class="num">II</span>
       <h2>强敌录</h2>
-      <p>两位已实装 Boss，风格截然不同：炼狱炎饕考验反制与献祭，荒冢尸潮考验优先斩首与清场节奏。破防、反制、献祭，每一场战斗都要求小队分工配合。</p>
+      <p>八位已实装 Boss。每一只都有一个必须读懂的破防机制：撞柱、拆桩、抢果、炸桶、反弹火球、先斩尸巫。站桩硬拼打不过，小队得分工配合。</p>
     </div>
     <div class="boss-main">
       <div class="boss-art rv"><img src="assets/boss_taotie_large.webp" alt="炼狱炎饕"></div>
       <div class="rv">
-        <span class="pill live">已实装</span> <span class="pill hot">T2 · 开放生态柱石</span>
+        <span class="pill live">已实装 · #05</span> <span class="pill hot">T2 · 开放生态柱石</span>
         <h3 class="boss-title" style="margin-top:14px">炼狱炎饕</h3>
         <div class="boss-sub">Infernal Taotie</div>
         <p style="margin-top:14px">被一锅辣菜从青铜祭鼎中唤醒的暴食凶兽。它会把地上的食物连同玩家一起吸过去，吞一口就回一大截血。</p>
@@ -490,7 +558,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
     <div class="boss-main boss-undead flip">
       <div class="boss-art rv"><img src="assets/boss_grave_tide.png" alt="荒冢尸潮 · 尸巫"></div>
       <div class="rv">
-        <span class="pill live">已实装</span> <span class="pill hot">T2 · 开放生态柱石</span>
+        <span class="pill live">已实装 · #06</span> <span class="pill hot">T2 · 开放生态柱石</span>
         <h3 class="boss-title" style="margin-top:14px">荒冢尸潮</h3>
         <div class="boss-sub">Grave Tide</div>
         <p style="margin-top:14px">在乱葬岗献上一块骨片，泥土便会剧烈翻涌——行尸、疾尸、幽魂与尸巫成群破土而出。只要尸巫还站着，倒下的不死生物就会不断爬起；优先斩首尸巫，才能让尸潮真正平息。</p>
@@ -514,17 +582,66 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       <div class="mech rv" data-n="03"><h5>幽魂与激怒 · 应对</h5><p>幽魂只受一半物理伤害，交给法术处理；同伴倒下会激怒全群加速 4 秒，稳住血量比贪输出更重要。</p></div>
     </div>
 
+    <div class="bestiary-head rv">
+      <h3>更多已实装强敌</h3>
+      <p>以下六位 Boss 的战斗、掉落与阶段都已可玩，世界内的召唤方式还在设计中，目前通过游戏内调试面板召唤测试。</p>
+    </div>
+    <div class="bestiary">
+      <article class="beast rv" style="--bc:#a7a29a">
+        <div class="beast-art"><img src="assets/boss_ironrhino.webp" alt="铁棘独角犀王" loading="lazy"></div>
+        <div class="beast-meta"><span>#01 · T1 野外先锋</span><span>7500 HP</span></div>
+        <h4>铁棘独角犀王</h4><div class="beast-en">Ironthorn Rhino King</div>
+        <p>正面几乎打不动。引它冲锋撞上铁棘岩柱或巨岩，撞柱眩晕期间易伤 +40%。二阶段解锁二连折返冲锋与铁棘齐射。</p>
+        <div class="beast-loot">铁棘犀角 · 铁棘甲片</div>
+      </article>
+      <article class="beast rv" style="--bc:#4fb3a8">
+        <div class="beast-art"><img src="assets/boss_shipwreckcrab.webp" alt="沧澜沉船魔蟹" loading="lazy"></div>
+        <div class="beast-meta"><span>#02 · T1 海岸先锋</span><span>8800 HP</span></div>
+        <h4>沧澜沉船魔蟹</h4><div class="beast-en">Abyssal Shipwreck Crab</div>
+        <p>背着整艘沉船的巨蟹，正面铁螯高额格挡，要绕侧背输出。涨潮期三线船炮齐射，退潮期引爆黑火药桶能永久炸掉一层船甲。</p>
+        <div class="beast-loot">沉船便携火炮 · 巨螯反震船盾 · 极品蟹黄皇</div>
+      </article>
+      <article class="beast rv" style="--bc:#5fa07c">
+        <div class="beast-art"><img src="assets/boss_bronzegolem.webp" alt="青铜镇墓傀儡" loading="lazy"></div>
+        <div class="beast-meta"><span>#03 · T1 野外先锋</span><span>9000 HP</span></div>
+        <h4>青铜镇墓傀儡</h4><div class="beast-en">Terracotta-Bronze Tomb Guardian</div>
+        <p>手持青铜长刀的兵马俑将魂。它升起镇墓符阵桩后，6.5 秒内拆光全部符桩就能让符核过载，眩晕 4.5 秒、减伤失效、易伤 +40%。</p>
+        <div class="beast-loot">古青铜纹甲 · 镇墓青铜符核</div>
+      </article>
+      <article class="beast rv" style="--bc:#9c6bd1">
+        <div class="beast-art"><img src="assets/boss_swampfrog.webp" alt="暗沼毒蛙王" loading="lazy"></div>
+        <div class="beast-meta"><span>#04 · T1 野外先锋</span><span>8500 HP</span></div>
+        <h4>暗沼毒蛙王</h4><div class="beast-en">Dark Swamp Frog King</div>
+        <p>鼓腮瞄准时横向闪开直线长舌。队友被卷走后，全队集中打出 220 伤害即可打断救人，毒蛙王眩晕 3.5 秒。二阶段有二连蛙跳与 6 连爆炸毒泡。</p>
+        <div class="beast-loot">暗沼毒囊 · 巨蛙黏韧舌</div>
+      </article>
+      <article class="beast rv" style="--bc:#d6b44c">
+        <div class="beast-art"><img src="assets/boss_mothertree.webp" alt="万果母树·丰饶之灵" loading="lazy"></div>
+        <div class="beast-meta"><span>#07 · T2 生态柱石</span><span>15000 HP</span></div>
+        <h4>万果母树·丰饶之灵</h4><div class="beast-en">Mother Tree of Abundance</div>
+        <p>母树摇落丰饶圣果时要抢先摘走或打爆，别让它吸回去回血。圣果全被夺走会触发枯萎反噬，队伍获得「丰饶狂潮」增益。二阶段果灵护卫苏醒。</p>
+        <div class="beast-loot">丰饶神木芯 · 万果甘露 · 丰饶圣果</div>
+      </article>
+      <article class="beast rv" style="--bc:#8fd0ef">
+        <div class="beast-art"><img src="assets/boss_frostwyrm.webp" alt="霜骸骨龙" loading="lazy"></div>
+        <div class="beast-meta"><span>#08 · T2 冬季巨龙</span><span>11500 HP</span></div>
+        <h4>霜骸骨龙</h4><div class="beast-en">Frostbone Wyrm</div>
+        <p>怕火，火焰伤害 +25%。寒冰囚棺冻住队友后敲 2 下或用火融开；冰翼俯冲要横向闪避。二阶段召唤双寒冰龙卷封锁战场。</p>
+        <div class="beast-loot">霜骸龙角冠 · 寒霜龙骨杖 · 永恒冰心</div>
+      </article>
+    </div>
+
     <div class="pyramid rv">
-      <h3>十四席强敌金字塔</h3>
-      <p>从野外先锋到终局王座，按强度分为四层。高亮为已实装 Boss，其余为规划中。</p>
+      <h3>强敌金字塔</h3>
+      <p>从野外先锋到终局王座，按强度分为四层。高亮为已实装 Boss（8 位），其余为规划中。</p>
       <div class="tier-label">T4 · 终局王座</div>
       <div class="tier"><div class="t">洛斯里克堕落圣王</div><div class="t">太古饕餮祖神 · 隐藏</div></div>
       <div class="tier-label">T3 · 35 天周期天灾</div>
       <div class="tier"><div class="t">蚀日金乌 · D35</div><div class="t">赤渊灾厄龙兽 · D70</div><div class="t">双界裂隙双子 · D105</div></div>
       <div class="tier-label">T2 · 开放生态柱石</div>
-      <div class="tier"><div class="t got">炼狱炎饕</div><div class="t got">荒冢尸潮</div><div class="t">万果母树·丰饶之灵</div><div class="t">雷鸣剑圣</div><div class="t">玄冥青铜巨龟</div></div>
+      <div class="tier"><div class="t got">炼狱炎饕</div><div class="t got">荒冢尸潮</div><div class="t got">万果母树·丰饶之灵</div><div class="t got">霜骸骨龙</div><div class="t">雷鸣剑圣</div><div class="t">玄冥青铜巨龟</div></div>
       <div class="tier-label">T1 · 野外先锋领主</div>
-      <div class="tier"><div class="t">铁棘独角犀王</div><div class="t">腐果古树精</div><div class="t">青铜镇墓傀儡</div><div class="t">暗沼毒蛙王</div></div>
+      <div class="tier"><div class="t got">铁棘独角犀王</div><div class="t got">沧澜沉船魔蟹</div><div class="t got">青铜镇墓傀儡</div><div class="t got">暗沼毒蛙王</div></div>
     </div>
   </div>
 </section>
@@ -583,13 +700,13 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
       <p>当前处于 Phase 0：先把角色小队打磨扎实，再逐步铺开生态、NPC 和 Boss 池。下面的数字是现状与目标的对照。</p>
     </div>
     <div class="road rv">
-      <div><div class="k">4<small> / 8</small></div><h4>可玩角色</h4><p>圣骑士、巨剑骑士、游侠与月光法师已实装。</p><div class="meter"><i style="--v:50%"></i></div></div>
-      <div><div class="k">2<small> / 14</small></div><h4>Boss 金字塔</h4><p>炼狱炎饕、荒冢尸潮已实装。</p><div class="meter"><i style="--v:14%"></i></div></div>
+      <div><div class="k">6<small> / 10</small></div><h4>可玩角色</h4><p>圣骑士、巨剑骑士、游侠、月光法师、霸枪浪客、白狼猎魔人已实装；还剩 4 席规划。</p><div class="meter"><i style="--v:60%"></i></div></div>
+      <div><div class="k">8<small> / 15</small></div><h4>Boss 金字塔</h4><p>T1 四席全部实装，T2 实装 4 席；T3 天灾与 T4 终局待开发。</p><div class="meter"><i style="--v:53%"></i></div></div>
       <div><div class="k">0<small> / 4</small></div><h4>核心 NPC</h4><p>老骑士铁匠、流亡御厨、青铜守鼎人、游方奇货商。</p><div class="meter"><i style="--v:0%"></i></div></div>
       <div><div class="k">35<small> 天</small></div><h4>周期天灾</h4><p>每 35 天强敌降临，提前 3 天天象预警（可配置 30/35/40）。</p><div class="meter"><i style="--v:0%"></i></div></div>
     </div>
     <div class="timeline rv">
-      <div class="now"><b>角色小队</b>4 位角色与技能、料理与作物、炼狱炎饕与荒冢尸潮两位 Boss。进行中。</div>
+      <div class="now"><b>角色与 Boss 原型</b>6 位角色、8 位 Boss、料理与作物已可玩。进行中。</div>
       <div><b>生态与天灾框架</b>果树与植物、35 天强敌导演系统。</div>
       <div><b>NPC 与据点</b>铁匠、御厨、守鼎人、奇货商。</div>
       <div><b>T1–T4 强敌</b>逐步扩充 Boss 池，直至终局王座。</div>
